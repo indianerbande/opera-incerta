@@ -75,7 +75,7 @@ Benötigt Node.js 24.15.0 oder eine neuere 24.x-Ausgabe und die in
 `package.json` festgelegte pnpm-Version:
 
 ```shell
-git clone https://github.com/indianerbande/opera-incerta.git
+git clone https://github.com/reitboeck/opera-incerta.git
 cd opera-incerta
 corepack enable
 corepack prepare pnpm@11.24.0 --activate

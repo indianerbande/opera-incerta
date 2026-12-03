@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Before writing: the [project status](https://github.com/indianerbande/opera-incerta/blob/main/docs/en/project-status.md) lists what is deliberately not built yet, and the [roadmap](https://github.com/indianerbande/opera-incerta/blob/main/docs/engineering/roadmap.md) lists what is planned. If your idea is already there, an issue that says *why it matters to you* is still useful.
+        Before writing: the [project status](https://github.com/reitboeck/opera-incerta/blob/main/docs/en/project-status.md) lists what is deliberately not built yet, and the [roadmap](https://github.com/reitboeck/opera-incerta/blob/main/docs/engineering/roadmap.md) lists what is planned. If your idea is already there, an issue that says *why it matters to you* is still useful.
   - type: textarea
     id: problem
     attributes:

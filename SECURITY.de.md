@@ -15,7 +15,7 @@ Legen Sie eine vermutete Schwachstelle nicht in einem öffentlichen Issue
 offen. Verwenden Sie das vertrauliche Meldeformular von GitHub für dieses
 Repository:
 
-https://github.com/indianerbande/opera-incerta/security/advisories/new
+https://github.com/reitboeck/opera-incerta/security/advisories/new
 
 Nennen Sie den betroffenen Build — die Zeile am Fuß des Startfensters oder in
 der Fußleiste der Einstellungen, oder den Commit, aus dem Sie gebaut haben —,

@@ -70,7 +70,7 @@ Use Node.js 24.15.0 or a newer 24.x release, and the pnpm version pinned in
 `package.json`:
 
 ```shell
-git clone https://github.com/indianerbande/opera-incerta.git
+git clone https://github.com/reitboeck/opera-incerta.git
 cd opera-incerta
 corepack enable
 corepack prepare pnpm@11.24.0 --activate

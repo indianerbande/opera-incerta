@@ -35,7 +35,7 @@ Then check `node --version` (24.x) and `pnpm --version` (11.24.0).
 ## Clone and install
 
 ```shell
-git clone https://github.com/indianerbande/opera-incerta.git
+git clone https://github.com/reitboeck/opera-incerta.git
 cd opera-incerta
 npm install --global pnpm@11.24.0
 pnpm install --frozen-lockfile

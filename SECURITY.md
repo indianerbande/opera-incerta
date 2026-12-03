@@ -14,7 +14,7 @@ binaries yet.
 Do not disclose a suspected vulnerability in a public issue. Use GitHub's
 private vulnerability-reporting form for this repository:
 
-https://github.com/indianerbande/opera-incerta/security/advisories/new
+https://github.com/reitboeck/opera-incerta/security/advisories/new
 
 Include the affected build — the line at the foot of the launcher or in the
 settings dialog's footer, or the commit you built from — the operating system,
